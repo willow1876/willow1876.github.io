@@ -1,0 +1,765 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>鱿鱼by2177_鱿鱼by2177品牌官网_鱿鱼by2177系列资讯</title>
+  <meta name="description" content="鱿鱼by2177品牌官方网站，呈现鱿鱼by2177系列产品、创作故事、使用指南与会员资讯，探索鱿鱼by2177轻松有趣的生活方式。">
+  <meta name="keywords" content="鱿鱼by2177,鱿鱼by2177官网,鱿鱼by2177系列,鱿鱼by2177资讯">
+  <meta name="author" content="鱿鱼by2177">
+  <meta property="og:title" content="鱿鱼by2177_鱿鱼by2177品牌官网_鱿鱼by2177系列资讯">
+  <meta property="og:description" content="鱿鱼by2177品牌官网，了解鱿鱼by2177产品系列、创作故事与使用指南。">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://www.example-squid2177.com/">
+  <style>
+    :root{
+      --brand:#0e7c86;
+      --brand-deep:#0a5a62;
+      --brand-soft:#d6f0f1;
+      --accent:#e8703a;
+      --accent-soft:#fde6da;
+      --ink:#1c2b33;
+      --ink-mid:#41555f;
+      --ink-light:#6c828c;
+      --line:#dbe6e8;
+      --bg:#f6fafa;
+      --white:#ffffff;
+      --radius:14px;
+      --shadow:0 8px 26px rgba(14,124,134,.10);
+      --maxw:1160px;
+    }
+    *{box-sizing:border-box;}
+    html{scroll-behavior:smooth;}
+    body{
+      margin:0;
+      font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+      color:var(--ink);
+      background:var(--bg);
+      line-height:1.75;
+      font-size:16px;
+      -webkit-font-smoothing:antialiased;
+    }
+    img{max-width:100%;height:auto;display:block;}
+    a{color:var(--brand-deep);text-decoration:none;}
+    a:hover,a:focus{color:var(--accent);}
+    :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+    h1,h2,h3,h4{margin:0 0 .6em;line-height:1.35;font-weight:700;letter-spacing:.01em;}
+    h1{font-size:clamp(1.7rem,4vw,2.6rem);}
+    h2{font-size:clamp(1.35rem,2.8vw,1.95rem);color:var(--brand-deep);}
+    h3{font-size:clamp(1.08rem,2vw,1.28rem);color:var(--ink);}
+    p{margin:0 0 1em;}
+    ul{margin:0 0 1em;padding-left:1.2em;}
+    .wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto;}
+    .skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999;border-radius:0 0 8px 0;}
+    .skip:focus{left:0;}
+
+    /* ---------- Header ---------- */
+    .site-header{
+      position:sticky;top:0;z-index:50;
+      background:rgba(255,255,255,.92);
+      backdrop-filter:blur(8px);
+      border-bottom:1px solid var(--line);
+    }
+    .header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+    .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;color:var(--brand-deep);letter-spacing:.02em;}
+    .logo-mark{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--brand),#37b3b9);color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;}
+    .logo small{display:block;font-size:.62rem;font-weight:500;color:var(--ink-light);letter-spacing:.14em;}
+    .nav{margin-left:auto;}
+    .nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;}
+    .nav a{display:block;padding:.45rem .72rem;border-radius:8px;color:var(--ink-mid);font-size:.94rem;font-weight:500;transition:background .2s,color .2s;}
+    .nav a:hover,.nav a:focus{background:var(--brand-soft);color:var(--brand-deep);}
+    .nav a.active{color:var(--brand-deep);background:var(--brand-soft);}
+    .nav-toggle{
+      display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+      padding:.55rem .8rem;font-size:.95rem;font-weight:600;cursor:pointer;
+    }
+    .header-cta{display:inline-flex;align-items:center;gap:.4rem;background:var(--accent);color:#fff;padding:.5rem 1rem;border-radius:999px;font-size:.9rem;font-weight:600;transition:transform .2s,background .2s;}
+    .header-cta:hover,.header-cta:focus{color:#fff;background:#d15f2c;transform:translateY(-1px);}
+
+    @media (max-width:900px){
+      .nav-toggle{display:inline-block;}
+      .header-cta{display:none;}
+      .nav{
+        display:none;width:100%;margin:0;
+      }
+      .nav.open{display:block;}
+      .nav ul{flex-direction:column;gap:.1rem;padding:.5rem 0;}
+      .nav a{padding:.7rem .9rem;font-size:1rem;}
+      .header-inner{flex-wrap:wrap;}
+    }
+
+    /* ---------- Hero ---------- */
+    .hero{
+      position:relative;overflow:hidden;
+      background:linear-gradient(160deg,#eefafa 0%,#d9f1f2 55%,#f5fbfb 100%);
+      border-bottom:1px solid var(--line);
+    }
+    .hero::after{
+      content:"";position:absolute;right:-120px;top:-80px;width:340px;height:340px;border-radius:50%;
+      background:radial-gradient(circle,rgba(14,124,134,.18),rgba(14,124,134,0) 70%);
+    }
+    .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:3rem 0 3.4rem;}
+    .eyebrow{display:inline-flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);color:var(--brand-deep);font-size:.82rem;font-weight:600;padding:.3rem .85rem;border-radius:999px;margin-bottom:1rem;}
+    .eyebrow .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);}
+    .hero h1 em{font-style:normal;color:var(--brand);}
+    .hero-sub{font-size:1.05rem;color:var(--ink-mid);max-width:38em;}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;padding:.7rem 1.35rem;border-radius:999px;font-weight:600;font-size:.95rem;border:1.5px solid transparent;cursor:pointer;transition:all .2s;}
+    .btn-primary{background:var(--brand);color:#fff;}
+    .btn-primary:hover,.btn-primary:focus{background:var(--brand-deep);color:#fff;transform:translateY(-2px);box-shadow:var(--shadow);}
+    .btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--brand);}
+    .btn-ghost:hover,.btn-ghost:focus{background:var(--brand-soft);color:var(--brand-deep);}
+    .hero-figure{position:relative;}
+    .hero-figure img{border-radius:22px;box-shadow:0 18px 44px rgba(10,90,98,.18);}
+    .hero-badge{
+      position:absolute;left:-14px;bottom:-18px;background:#fff;border-radius:14px;padding:.7rem 1rem;
+      box-shadow:var(--shadow);display:flex;gap:.6rem;align-items:center;font-size:.85rem;color:var(--ink-mid);
+    }
+    .hero-badge strong{color:var(--brand-deep);font-size:1.15rem;display:block;line-height:1.2;}
+    @media (max-width:900px){
+      .hero-grid{grid-template-columns:1fr;padding:2rem 0 2.6rem;gap:1.8rem;}
+      .hero-badge{left:10px;bottom:-16px;}
+    }
+
+    /* ---------- Stats ---------- */
+    .stats{background:#fff;border-bottom:1px solid var(--line);}
+    .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0;}
+    .stat{text-align:center;padding:.4rem;}
+    .stat strong{display:block;font-size:clamp(1.4rem,3vw,1.9rem);color:var(--brand);font-weight:800;line-height:1.2;}
+    .stat span{font-size:.85rem;color:var(--ink-light);}
+    @media (max-width:640px){
+      .stats-grid{grid-template-columns:repeat(2,1fr);}
+    }
+
+    /* ---------- Sections ---------- */
+    section{padding:3.2rem 0;}
+    .section-head{max-width:44em;margin-bottom:2rem;}
+    .section-head p{color:var(--ink-mid);margin:0;}
+    .section-tag{display:inline-block;font-size:.78rem;letter-spacing:.16em;color:var(--accent);font-weight:700;margin-bottom:.45rem;}
+
+    /* ---------- About ---------- */
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:center;}
+    .about-figure img{border-radius:18px;box-shadow:var(--shadow);}
+    .about-points{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem;}
+    .about-points li{display:flex;gap:.65rem;align-items:flex-start;color:var(--ink-mid);}
+    .about-points svg{flex:0 0 20px;margin-top:.28rem;}
+    @media (max-width:860px){.about-grid{grid-template-columns:1fr;}}
+
+    /* ---------- Filter / 系列 ---------- */
+    .series-toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;}
+    .chip{
+      border:1.5px solid var(--line);background:#fff;color:var(--ink-mid);
+      padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;font-weight:500;transition:all .2s;
+    }
+    .chip:hover,.chip:focus{border-color:var(--brand);color:var(--brand-deep);}
+    .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+    .filter-input{
+      margin-left:auto;min-width:200px;padding:.5rem .9rem;border-radius:999px;border:1.5px solid var(--line);
+      font-size:.9rem;font-family:inherit;color:var(--ink);background:#fff;
+    }
+    .filter-input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft);}
+    @media (max-width:640px){.filter-input{margin-left:0;width:100%;}}
+    .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.4rem;}
+    .card{
+      background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+      display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+    }
+    .card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9dfe1;}
+    .card figure{margin:0;overflow:hidden;aspect-ratio:16/10;background:var(--brand-soft);}
+    .card figure img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+    .card:hover figure img{transform:scale(1.04);}
+    .card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1;}
+    .card-body h3{margin-bottom:.4rem;}
+    .card-body p{color:var(--ink-mid);font-size:.92rem;flex:1;}
+    .card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:.9rem;font-size:.8rem;color:var(--ink-light);}
+    .card-tag{background:var(--accent-soft);color:#b1471c;border-radius:999px;padding:.12rem .6rem;font-size:.75rem;font-weight:600;}
+    .card-empty{grid-column:1/-1;text-align:center;color:var(--ink-light);padding:2rem 0;}
+
+    /* ---------- Guide ---------- */
+    .guide-wrap{display:grid;grid-template-columns:314px 1fr;gap:2.4rem;align-items:start;}
+    .guide-media img{border-radius:18px;box-shadow:var(--shadow);}
+    .guide-media figcaption{font-size:.8rem;color:var(--ink-light);margin-top:.5rem;text-align:center;}
+    .accordion{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;}
+    .acc-item + .acc-item{border-top:1px solid var(--line);}
+    .acc-btn{
+      width:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+      background:#fff;border:0;padding:1rem 1.15rem;text-align:left;font-family:inherit;
+      font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;transition:background .2s;
+    }
+    .acc-btn:hover,.acc-btn:focus{background:var(--brand-soft);color:var(--brand-deep);}
+    .acc-btn .sign{flex:0 0 22px;height:22px;border-radius:50%;background:var(--brand-soft);color:var(--brand-deep);display:grid;place-items:center;font-weight:800;transition:transform .25s;}
+    .acc-btn[aria-expanded="true"] .sign{transform:rotate(45deg);background:var(--brand);color:#fff;}
+    .acc-panel{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+    .acc-panel-inner{padding:0 1.15rem 1.1rem;color:var(--ink-mid);font-size:.94rem;}
+    @media (max-width:860px){.guide-wrap{grid-template-columns:1fr;}}
+
+    /* ---------- Story / 资讯 ---------- */
+    .news-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.4rem;}
+    .news-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.25rem;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;}
+    .news-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+    .news-card time{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.06em;}
+    .news-card h3{margin:.4rem 0 .5rem;}
+    .news-card p{font-size:.92rem;color:var(--ink-mid);flex:1;margin-bottom:.8rem;}
+    .news-actions{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;}
+    .icon-btn{
+      display:inline-flex;align-items:center;gap:.35rem;background:#fff;border:1.5px solid var(--line);
+      border-radius:999px;padding:.32rem .8rem;font-size:.82rem;color:var(--ink-mid);cursor:pointer;font-family:inherit;transition:all .2s;
+    }
+    .icon-btn:hover,.icon-btn:focus{border-color:var(--brand);color:var(--brand-deep);}
+    .icon-btn.liked{border-color:var(--accent);color:var(--accent);background:var(--accent-soft);}
+    .icon-btn.saved{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft);}
+
+    /* ---------- Comments ---------- */
+    .comment-block{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.35rem;margin-top:1.6rem;}
+    .comment-head{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:.9rem;}
+    .comment-head h3{margin:0;}
+    .comment-list{list-style:none;padding:0;margin:0;display:grid;gap:1rem;}
+    .comment-item{display:flex;gap:.8rem;align-items:flex-start;}
+    .avatar{flex:0 0 40px;width:40px;height:40px;border-radius:50%;background:var(--brand-soft);color:var(--brand-deep);display:grid;place-items:center;font-weight:700;}
+    .comment-item .who{font-weight:600;font-size:.92rem;}
+    .comment-item .txt{font-size:.92rem;color:var(--ink-mid);margin:.1rem 0 0;}
+    .hidden{display:none;}
+
+    /* ---------- CTA ---------- */
+    .cta-band{
+      background:linear-gradient(135deg,var(--brand-deep),var(--brand) 60%,#2ba3aa);
+      color:#fff;border-radius:22px;padding:2.4rem 2rem;display:grid;grid-template-columns:1.4fr 1fr;gap:1.8rem;align-items:center;
+      box-shadow:0 18px 40px rgba(10,90,98,.24);
+    }
+    .cta-band h2{color:#fff;margin-bottom:.5rem;}
+    .cta-band p{color:#d9f3f4;margin:0;font-size:.95rem;}
+    .cta-fields{display:grid;gap:.7rem;}
+    .cta-fields input{
+      width:100%;padding:.7rem .95rem;border-radius:10px;border:1px solid rgba(255,255,255,.34);
+      background:rgba(255,255,255,.14);color:#fff;font-family:inherit;font-size:.92rem;
+    }
+    .cta-fields input::placeholder{color:#cdeeef;}
+    .cta-fields input:focus{outline:none;background:rgba(255,255,255,.22);border-color:#fff;}
+    .cta-fields button{
+      background:#fff;color:var(--brand-deep);border:0;border-radius:10px;padding:.72rem 1rem;
+      font-weight:700;font-size:.95rem;cursor:pointer;font-family:inherit;transition:transform .2s,background .2s;
+    }
+    .cta-fields button:hover,.cta-fields button:focus{transform:translateY(-2px);background:#e8fbfb;}
+    .form-msg{font-size:.84rem;color:#c8f6ef;min-height:1.2em;margin:.2rem 0 0;}
+    @media (max-width:800px){.cta-band{grid-template-columns:1fr;padding:1.8rem 1.3rem;}}
+
+    /* ---------- Footer ---------- */
+    .site-footer{background:#0f2b31;color:#bcd3d7;padding:2.6rem 0 1.4rem;font-size:.9rem;margin-top:1rem;}
+    .footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:2rem;margin-bottom:1.8rem;}
+    .site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.8rem;}
+    .site-footer a{color:#bcd3d7;}
+    .site-footer a:hover,.site-footer a:focus{color:#fff;}
+    .footer-links{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;}
+    .footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1rem;font-size:.8rem;color:#8ea8ad;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+    .footer-logo{display:inline-flex;align-items:center;gap:.55rem;color:#fff;font-weight:800;font-size:1.05rem;margin-bottom:.6rem;}
+    @media (max-width:760px){.footer-grid{grid-template-columns:1fr;gap:1.4rem;}}
+
+    /* ---------- Back to top & toast ---------- */
+    .to-top{
+      position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+      background:var(--brand);color:#fff;border:0;cursor:pointer;display:grid;place-items:center;
+      box-shadow:var(--shadow);opacity:0;pointer-events:none;transform:translateY(10px);transition:all .25s;z-index:60;font-size:1.05rem;
+    }
+    .to-top.show{opacity:1;pointer-events:auto;transform:none;}
+    .to-top:hover,.to-top:focus{background:var(--brand-deep);}
+    .toast{
+      position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+      background:#0f2b31;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.88rem;
+      opacity:0;pointer-events:none;transition:all .3s;z-index:80;box-shadow:0 10px 26px rgba(0,0,0,.24);max-width:90vw;text-align:center;
+    }
+    .toast.show{opacity:1;transform:translate(-50%,0);}
+  </style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳转到主要内容</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="#top" aria-label="鱿鱼by2177 首页">
+        <span class="logo-mark" aria-hidden="true">鱿</span>
+        <span>鱿鱼by2177<small>SQUID BY 2177</small></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+      <nav class="nav" id="siteNav" aria-label="主导航">
+        <ul>
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#series">系列一览</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#news">最新资讯</a></li>
+          <li><a href="#join">加入我们</a></li>
+        </ul>
+      </nav>
+      <a class="header-cta" href="#join">预约体验</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow"><span class="dot" aria-hidden="true"></span>鱿鱼by2177 · 轻趣生活方式品牌</span>
+          <h1 id="hero-title">鱿鱼by2177，把日常过成<em>有弹性</em>的样子</h1>
+          <p class="hero-sub">鱿鱼by2177 是一群热爱海边与手作的人共同打造的品牌。我们围绕触感、色彩与陪伴感，持续推出鱿鱼by2177 系列生活用品与内容栏目，让每一次使用都轻松、松弛、有一点小小的惊喜。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#series">浏览鱿鱼by2177系列</a>
+            <a class="btn btn-ghost" href="#about">了解品牌故事</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&w=900&q=70" alt="鱿鱼by2177品牌海边创作场景，柔和的蓝绿色调与手作材料" width="900" height="640" loading="eager">
+          <figcaption class="hero-badge"><span><strong>2177</strong>次灵感记录</span><span>来自海岸线的日常观察</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="鱿鱼by2177品牌数据">
+      <div class="wrap stats-grid">
+        <div class="stat"><strong>2177</strong><span>条创作笔记</span></div>
+        <div class="stat"><strong>36</strong><span>款在售系列</span></div>
+        <div class="stat"><strong>12</strong><span>座合作城市</span></div>
+        <div class="stat"><strong>98%</strong><span>用户复购意愿</span></div>
+      </div>
+    </section>
+
+    <section id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <div class="about-grid">
+          <div>
+            <span class="section-tag">ABOUT · 品牌故事</span>
+            <h2 id="about-title">鱿鱼by2177 的起点，是一间靠海的小工作间</h2>
+            <p>鱿鱼by2177 最早只是几位设计师在海边合租的一间工作间。我们把捡来的浮木、旧渔网和手写标签重新整理，做成第一批鱿鱼by2177 样品，并记录下每一次试验的编号。编号累积到 2177 时，我们决定把这份松弛又专注的生活态度做成一个长期品牌。</p>
+            <p>今天的鱿鱼by2177 仍然坚持小批量、可长期使用的产品思路。我们相信，好的物件不需要喧哗，它会在日常里安静地陪着你：一只杯子、一条布巾、一本随手翻的小册子，都能成为鱿鱼by2177 与你之间的暗号。</p>
+            <ul class="about-points">
+              <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#d6f0f1"/><path d="M6 10.4l2.6 2.6L14 7.6" stroke="#0e7c86" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span>坚持原创设计，鱿鱼by2177 所有图案均由团队手绘完成。</span></li>
+              <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#d6f0f1"/><path d="M6 10.4l2.6 2.6L14 7.6" stroke="#0e7c86" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span>小批量生产，鱿鱼by2177 每季上新不超过九款。</span></li>
+              <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#d6f0f1"/><path d="M6 10.4l2.6 2.6L14 7.6" stroke="#0e7c86" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span>包装可回收，鱿鱼by2177 与本地回收站长期合作。</span></li>
+            </ul>
+          </div>
+          <figure class="about-figure">
+            <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?auto=format&fit=crop&w=860&q=70" alt="鱿鱼by2177设计工作间内的手作材料与样品陈列" width="860" height="640" loading="lazy">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="series" aria-labelledby="series-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="section-tag">COLLECTION · 系列一览</span>
+          <h2 id="series-title">按心情挑选你的鱿鱼by2177</h2>
+          <p>以下为鱿鱼by2177 当前在售与预告系列，可用标签或关键词快速筛选。所有产品均围绕触感、耐用与可回收包装展开。</p>
+        </div>
+        <div class="series-toolbar" role="group" aria-label="鱿鱼by2177系列筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="家居">家居</button>
+          <button class="chip" data-filter="出行">出行</button>
+          <button class="chip" data-filter="文具">文具</button>
+          <button class="chip" data-filter="限定">限定</button>
+          <input class="filter-input" id="seriesSearch" type="search" placeholder="搜索鱿鱼by2177系列…" aria-label="搜索鱿鱼by2177系列">
+        </div>
+        <div class="cards" id="seriesGrid" aria-live="polite">
+          <article class="card" data-cat="家居" data-name="潮汐杯 2177">
+            <figure><img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=640&q=70" alt="鱿鱼by2177潮汐杯系列陶瓷杯，蓝绿色釉面" width="640" height="400" loading="lazy"></figure>
+            <div class="card-body">
+              <span class="card-tag">家居</span>
+              <h3>潮汐杯 2177</h3>
+              <p>手工上釉的厚壁杯，杯底刻有鱿鱼by2177 编号。适合清晨的第一杯水，也适合深夜写字的陪伴。</p>
+              <div class="card-meta"><span>容量 320ml</span><span>¥129</span></div>
+            </div>
+          </article>
+          <article class="card" data-cat="出行" data-name="海岸布包 2177">
+            <figure><img src="https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=640&q=70" alt="鱿鱼by2177海岸布包，米蓝色帆布材质与手绘纹样" width="640" height="400" loading="lazy"></figure>
+            <div class="card-body">
+              <span class="card-tag">出行</span>
+              <h3>海岸布包 2177</h3>
+              <p>加厚帆布与加固提手，能装下笔记本、水杯与一件薄外套。鱿鱼by2177 的日常通勤选择。</p>
+              <div class="card-meta"><span>尺寸 38×32cm</span><span>¥189</span></div>
+            </div>
+          </article>
+          <article class="card" data-cat="文具" data-name="编号手账 2177">
+            <figure><img src="https://images.unsplash.com/photo-1531346878377-a5be20888e57?auto=format&fit=crop&w=640&q=70" alt="鱿鱼by2177编号手账，摊开的笔记本与手写编号" width="640" height="400" loading="lazy"></figure>
+            <div class="card-body">
+              <span class="card-tag">文具</span>
+              <h3>编号手账 2177</h3>
+              <p>100g 米白纸，可平摊装订。每本封面印有独立的鱿鱼by2177 流水编号，适合记录灵感与每日小事。</p>
+              <div class="card-meta"><span>共 160 页</span><span>¥68</span></div>
+            </div>
+          </article>
+          <article class="card" data-cat="家居" data-name="浪纹盖毯 2177">
+            <figure><img src="https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format&fit=crop&w=640&q=70" alt="鱿鱼by2177浪纹盖毯，柔软织物与波浪纹理" width="640" height="400" loading="lazy"></figure>
+            <div class="card-body">
+              <span class="card-tag">家居</span>
+              <h3>浪纹盖毯 2177</h3>
+              <p>轻薄针织质地，适合沙发与午后阅读。鱿鱼by2177 为四季设计的常备款，柔软但不闷热。</p>
+              <div class="card-meta"><span>150×200cm</span><span>¥359</span></div>
+            </div>
+          </article>
+          <article class="card" data-cat="限定" data-name="深潜香氛 2177">
+            <figure><img src="https://images.unsplash.com/photo-1602874801006-e26c8a5b5b6d?auto=format&fit=crop&w=640&q=70" alt="鱿鱼by2177深潜香氛限定款玻璃瓶与深蓝包装" width="640" height="400" loading="lazy"></figure>
+            <div class="card-body">
+              <span class="card-tag">限定</span>
+              <h3>深潜香氛 2177</h3>
+              <p>海盐、雪松与一点点柑橘。鱿鱼by2177 年度限定香型，只在秋冬季度短暂上架。</p>
+              <div class="card-meta"><span>50ml</span><span>¥269</span></div>
+            </div>
+          </article>
+          <article class="card" data-cat="出行" data-name="拾光水壶 2177">
+            <figure><img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=640&q=70" alt="鱿鱼by2177拾光水壶，不锈钢保温水壶与织物挂带" width="640" height="400" loading="lazy"></figure>
+            <div class="card-body">
+              <span class="card-tag">出行</span>
+              <h3>拾光水壶 2177</h3>
+              <p>双层真空保温，配可拆卸织物挂带。鱿鱼by2177 希望你在路上也能喝到温度刚好的水。</p>
+              <div class="card-meta"><span>容量 500ml</span><span>¥159</span></div>
+            </div>
+          </article>
+          <p class="card-empty" id="cardEmpty">没有找到匹配的鱿鱼by2177系列，换个关键词试试。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="guide" aria-labelledby="guide-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="section-tag">GUIDE · 使用指南</span>
+          <h2 id="guide-title">关于鱿鱼by2177，你可能想知道的</h2>
+          <p>从清洗保养到编号查询，我们把常见问题整理在这里，方便你更快上手鱿鱼by2177。</p>
+        </div>
+        <div class="guide-wrap">
+          <figure class="guide-media">
+            <img src="https://images.unsplash.com/photo-1481277542470-605612bd2d61?auto=format&fit=crop&w=640&q=70" alt="鱿鱼by2177日常使用场景，整洁桌面上摆放系列用品" width="640" height="800" loading="lazy">
+            <figcaption>鱿鱼by2177 · 日常使用场景</figcaption>
+          </figure>
+          <div class="accordion" id="faqAccordion">
+            <div class="acc-item">
+              <button class="acc-btn" aria-expanded="true">鱿鱼by2177 的产品编号有什么含义？<span class="sign" aria-hidden="true">+</span></button>
+              <div class="acc-panel"><div class="acc-panel-inner">每个鱿鱼by2177 产品都带有一组流水编号，编号即生产批次与设计灵感记录的对应码，可在本页资讯栏目查询对应的创作故事。</div></div>
+            </div>
+            <div class="acc-item">
+              <button class="acc-btn" aria-expanded="false">如何清洗与保养鱿鱼by2177 布艺产品？<span class="sign" aria-hidden="true">+</span></button>
+              <div class="acc-panel"><div class="acc-panel-inner">建议冷水手洗或使用洗衣袋轻柔模式，避免漂白剂与高温烘干。鱿鱼by2177 帆布类产品首次清洗会有轻微浮色，属正常现象。</div></div>
+            </div>
+            <div class="acc-item">
+              <button class="acc-btn" aria-expanded="false">鱿鱼by2177 支持线下体验吗？<span class="sign" aria-hidden="true">+</span></button>
+              <div class="acc-panel"><div class="acc-panel-inner">目前在 12 座城市设有合作体验点，可在预约入口提交城市与时间，鱿鱼by2177 工作人员会在两个工作日内回复。</div></div>
+            </div>
+            <div class="acc-item">
+              <button class="acc-btn" aria-expanded="false">限定系列会补货吗？<span class="sign" aria-hidden="true">+</span></button>
+              <div class="acc-panel"><div class="acc-panel-inner">鱿鱼by2177 限定系列通常只生产一批，售罄后不再补货，但会在次季推出同主题的新版本，关注资讯栏目可第一时间获知。</div></div>
+            </div>
+            <div class="acc-item">
+              <button class="acc-btn" aria-expanded="false">如何参与鱿鱼by2177 的投稿？<span class="sign" aria-hidden="true">+</span></button>
+              <div class="acc-panel"><div class="acc-panel-inner">我们欢迎分享你与鱿鱼by2177 的日常照片或故事。请在页面底部预约表单备注“投稿”，我们会发送具体的投稿说明。</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="news" aria-labelledby="news-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="section-tag">NEWS · 最新资讯</span>
+          <h2 id="news-title">鱿鱼by2177 的近期动态</h2>
+          <p>品牌手记、系列快讯与用户故事，都会在鱿鱼by2177 资讯栏目持续更新。喜欢哪一条，可以点赞或收藏。</p>
+        </div>
+        <div class="news-grid">
+          <article class="news-card">
+            <time datetime="2026-11-26">2026.11.26</time>
+            <h3>鱿鱼by2177 冬季限定「深潜」系列开启预约</h3>
+            <p>本季鱿鱼by2177 以深海色阶为灵感，推出香氛与织物组合。首批数量有限，预约用户可优先选择编号。</p>
+            <div class="news-actions">
+              <button class="icon-btn like-btn" aria-pressed="false"><span aria-hidden="true">♡</span><span class="like-count">128</span> 赞</button>
+              <button class="icon-btn save-btn" aria-pressed="false"><span aria-hidden="true">☆</span><span class="save-text">收藏</span></button>
+            </div>
+          </article>
+          <article class="news-card">
+            <time datetime="2026-11-12">2026.11.12</time>
+            <h3>鱿鱼by2177 海岸清洁日：与 120 位伙伴一起捡拾</h3>
+            <p>上周末，鱿鱼by2177 与本地环保组织完成今年第四次海岸清洁，回收材料将用于下一季包装内衬。</p>
+            <div class="news-actions">
+              <button class="icon-btn like-btn" aria-pressed="false"><span aria-hidden="true">♡</span><span class="like-count">96</span> 赞</button>
+              <button class="icon-btn save-btn" aria-pressed="false"><span aria-hidden="true">☆</span><span class="save-text">收藏</span></button>
+            </div>
+          </article>
+          <article class="news-card">
+            <time datetime="2026-10-30">2026.10.30</time>
+            <h3>编号 2177 的故事：一只被带去看海的杯子</h3>
+            <p>用户小岚把鱿鱼by2177 潮汐杯带去了北方海岸。她说，杯底的编号像是给日常盖的一枚小印章。</p>
+            <div class="news-actions">
+              <button class="icon-btn like-btn" aria-pressed="false"><span aria-hidden="true">♡</span><span class="like-count">211</span> 赞</button>
+              <button class="icon-btn save-btn" aria-pressed="false"><span aria-hidden="true">☆</span><span class="save-text">收藏</span></button>
+            </div>
+          </article>
+          <article class="news-card">
+            <time datetime="2026-10-08">2026.10.08</time>
+            <h3>鱿鱼by2177 手账共创计划公布年度入选名单</h3>
+            <p>本次共收到 640 份投稿，鱿鱼by2177 选取了 24 组日常记录，将在明年春季以联名内页形式呈现。</p>
+            <div class="news-actions">
+              <button class="icon-btn like-btn" aria-pressed="false"><span aria-hidden="true">♡</span><span class="like-count">74</span> 赞</button>
+              <button class="icon-btn save-btn" aria-pressed="false"><span aria-hidden="true">☆</span><span class="save-text">收藏</span></button>
+            </div>
+          </article>
+        </div>
+
+        <div class="comment-block">
+          <div class="comment-head">
+            <h3>鱿鱼by2177 读者留言</h3>
+            <button class="icon-btn" id="commentToggle" aria-expanded="false" aria-controls="commentList">展开全部留言</button>
+          </div>
+          <ul class="comment-list" id="commentList">
+            <li class="comment-item">
+              <span class="avatar" aria-hidden="true">岚</span>
+              <div><p class="who">小岚</p><p class="txt">潮汐杯用了整整一年，釉色越看越顺眼，鱿鱼by2177 的厚壁手感真的很好。</p></div>
+            </li>
+            <li class="comment-item">
+              <span class="avatar" aria-hidden="true">舟</span>
+              <div><p class="who">阿舟</p><p class="txt">希望鱿鱼by2177 多出一些布艺小物，帆布包已经安利给同事了。</p></div>
+            </li>
+            <li class="comment-item hidden extra-comment">
+              <span class="avatar" aria-hidden="true">禾</span>
+              <div><p class="who">禾禾</p><p class="txt">手账的纸张很舒服，写钢笔也不洇，鱿鱼by2177 这个细节做得认真。</p></div>
+            </li>
+            <li class="comment-item hidden extra-comment">
+              <span class="avatar" aria-hidden="true">北</span>
+              <div><p class="who">北屿</p><p class="txt">参加过海岸清洁日，现场组织很有秩序，期待鱿鱼by2177 明年的活动。</p></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="join" aria-labelledby="join-title">
+      <div class="wrap">
+        <div class="cta-band">
+          <div>
+            <h2 id="join-title">成为鱿鱼by2177 的同行者</h2>
+            <p>留下联系方式，第一时间收到鱿鱼by2177 新品预售、线下体验点与共创计划的消息。我们不会频繁打扰你。</p>
+          </div>
+          <form class="cta-fields" id="joinForm" novalidate>
+            <input type="text" name="name" id="joinName" placeholder="你的昵称" aria-label="你的昵称" required>
+            <input type="email" name="email" id="joinEmail" placeholder="邮箱地址" aria-label="邮箱地址" required>
+            <button type="submit">提交预约</button>
+            <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo"><span class="logo-mark" aria-hidden="true">鱿</span>鱿鱼by2177</div>
+          <p>鱿鱼by2177 是一个围绕手感与日常陪伴的生活品牌。我们用小批量、可长期使用的方式，记录每一次编号与灵感的相遇。</p>
+        </div>
+        <div>
+          <h4>快速导航</h4>
+          <ul class="footer-links">
+            <li><a href="#about">品牌故事</a></li>
+            <li><a href="#series">系列一览</a></li>
+            <li><a href="#guide">使用指南</a></li>
+            <li><a href="#news">最新资讯</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>联系我们</h4>
+          <ul class="footer-links">
+            <li><a href="#join">预约与投稿</a></li>
+            <li><a href="#guide">编号查询</a></li>
+            <li><a href="#news">合作与共创</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 鱿鱼by2177 品牌官网 · 保留所有权利</span>
+        <span>本页内容围绕鱿鱼by2177 品牌与系列资讯整理</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Brand",
+    "name": "鱿鱼by2177",
+    "url": "https://www.example-squid2177.com/",
+    "description": "鱿鱼by2177 是围绕触感与日常陪伴的生活方式品牌，提供鱿鱼by2177 系列家居、出行与文具产品。",
+    "slogan": "把日常过成有弹性的样子",
+    "foundingDate": "2019",
+    "areaServed": "CN"
+  }
+  </script>
+
+  <script>
+  (function(){
+    "use strict";
+
+    /* ---------- 移动端导航 ---------- */
+    var navToggle = document.getElementById('navToggle');
+    var siteNav = document.getElementById('siteNav');
+    navToggle.addEventListener('click', function(){
+      var open = siteNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '收起' : '菜单';
+    });
+    siteNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && siteNav.classList.contains('open')){
+        siteNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单';
+      }
+    });
+
+    /* ---------- Toast ---------- */
+    var toast = document.getElementById('toast');
+    var toastTimer = null;
+    function showToast(msg){
+      toast.textContent = msg;
+      toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+    }
+
+    /* ---------- 系列筛选 + 搜索 ---------- */
+    var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+    var cards = Array.prototype.slice.call(document.querySelectorAll('#seriesGrid .card'));
+    var searchInput = document.getElementById('seriesSearch');
+    var emptyTip = document.getElementById('cardEmpty');
+    var currentCat = 'all';
+
+    function applyFilter(){
+      var kw = (searchInput.value || '').trim().toLowerCase();
+      var shown = 0;
+      cards.forEach(function(card){
+        var matchCat = currentCat === 'all' || card.getAttribute('data-cat') === currentCat;
+        var name = (card.getAttribute('data-name') || '').toLowerCase();
+        var text = card.textContent.toLowerCase();
+        var matchKw = !kw || name.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+        var visible = matchCat && matchKw;
+        card.style.display = visible ? '' : 'none';
+        if(visible) shown++;
+      });
+      emptyTip.style.display = shown ? 'none' : 'block';
+    }
+
+    chips.forEach(function(chip){
+      chip.addEventListener('click', function(){
+        chips.forEach(function(c){ c.classList.remove('active'); });
+        chip.classList.add('active');
+        currentCat = chip.getAttribute('data-filter');
+        applyFilter();
+      });
+    });
+    searchInput.addEventListener('input', applyFilter);
+
+    /* ---------- FAQ 折叠 ---------- */
+    var accBtns = Array.prototype.slice.call(document.querySelectorAll('.acc-btn'));
+    accBtns.forEach(function(btn){
+      var panel = btn.nextElementSibling;
+      if(btn.getAttribute('aria-expanded') === 'true'){
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+      btn.addEventListener('click', function(){
+        var expanded = btn.getAttribute('aria-expanded') === 'true';
+        /* 关闭其他项 */
+        accBtns.forEach(function(other){
+          if(other !== btn && other.getAttribute('aria-expanded') === 'true'){
+            other.setAttribute('aria-expanded','false');
+            other.nextElementSibling.style.maxHeight = '0px';
+          }
+        });
+        btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+        panel.style.maxHeight = expanded ? '0px' : panel.scrollHeight + 'px';
+      });
+    });
+
+    /* ---------- 点赞 ---------- */
+    document.querySelectorAll('.like-btn').forEach(function(btn){
+      btn.addEventListener('click', function(){
+        var countEl = btn.querySelector('.like-count');
+        var liked = btn.classList.toggle('liked');
+        var n = parseInt(countEl.textContent, 10) || 0;
+        countEl.textContent = liked ? n + 1 : Math.max(0, n - 1);
+        btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+        btn.querySelector('span').textContent = liked ? '♥' : '♡';
+        showToast(liked ? '已点赞，感谢支持鱿鱼by2177' : '已取消点赞');
+      });
+    });
+
+    /* ---------- 收藏 ---------- */
+    document.querySelectorAll('.save-btn').forEach(function(btn){
+      btn.addEventListener('click', function(){
+        var saved = btn.classList.toggle('saved');
+        var txt = btn.querySelector('.save-text');
+        var star = btn.querySelector('span');
+        txt.textContent = saved ? '已收藏' : '收藏';
+        star.textContent = saved ? '★' : '☆';
+        btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+        showToast(saved ? '已收藏，可在我的鱿鱼by2177 查看' : '已取消收藏');
+      });
+    });
+
+    /* ---------- 评论展开 ---------- */
+    var commentToggle = document.getElementById('commentToggle');
+    var extras = Array.prototype.slice.call(document.querySelectorAll('.extra-comment'));
+    commentToggle.addEventListener('click', function(){
+      var expanded = commentToggle.getAttribute('aria-expanded') === 'true';
+      extras.forEach(function(el){ el.classList.toggle('hidden', expanded); });
+      commentToggle.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      commentToggle.textContent = expanded ? '展开全部留言' : '收起留言';
+      if(!expanded){ showToast('已展开全部鱿鱼by2177 留言'); }
+    });
+
+    /* ---------- 预约表单 ---------- */
+    var joinForm = document.getElementById('joinForm');
+    var formMsg = document.getElementById('formMsg');
+    joinForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var name = document.getElementById('joinName').value.trim();
+      var email = document.getElementById('joinEmail').value.trim();
+      var emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+      if(!name){ formMsg.textContent = '请填写昵称后再提交。'; return; }
+      if(!emailOk){ formMsg.textContent = '请填写有效的邮箱地址。'; return; }
+      formMsg.textContent = '提交成功，鱿鱼by2177 会尽快与 ' + name + ' 联系。';
+      joinForm.reset();
+      showToast('预约信息已提交');
+    });
+
+    /* ---------- 回到顶部 ---------- */
+    var toTop = document.getElementById('toTop');
+    window.addEventListener('scroll', function(){
+      if(window.scrollY > 420){ toTop.classList.add('show'); }
+      else{ toTop.classList.remove('show'); }
+    }, {passive:true});
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+
+    /* ---------- 导航高亮 ---------- */
+    var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+    var sections = navLinks.map(function(a){
+      return document.querySelector(a.getAttribute('href'));
+    }).filter(Boolean);
+    if('IntersectionObserver' in window){
+      var obs = new IntersectionObserver(function(entries){
+        entries.forEach(function(entry){
+          if(entry.isIntersecting){
+            navLinks.forEach(function(a){
+              a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id);
+            });
+          }
+        });
+      }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+      sections.forEach(function(s){ obs.observe(s); });
+    }
+
+    applyFilter();
+  })();
+  </script>
+</body>
+</html>
